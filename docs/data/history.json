@@ -881,13 +881,13 @@
   },
   {
     "day": "2026-12-19",
-    "at": "2026-12-19T05:23:35.787Z",
+    "at": "2026-12-19T12:25:24.356Z",
     "dau": null,
     "wau": null,
     "mau": null,
     "installs": null,
-    "npmLastWeek": 185467,
-    "stars": 467,
+    "npmLastWeek": 192332,
+    "stars": 466,
     "forks": 85
   }
 ]
